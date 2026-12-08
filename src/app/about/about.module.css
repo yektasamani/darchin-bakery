@@ -1,0 +1,83 @@
+.hero {
+    max-width: 34rem;
+    text-align: center;
+    margin-inline: auto;
+    padding-block: 4rem 3rem;
+}
+
+.hero h1 {
+    font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+    color: var(--espresso);
+    margin-top: 0.75rem;
+}
+
+.story {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 3rem;
+    align-items: center;
+    padding-block: 1rem 5rem;
+}
+
+.storyPhoto {
+    border-radius: 1.5rem;
+    overflow: hidden;
+    background-color: var(--sage);
+}
+
+.storyPhoto img {
+    display: block;
+}
+
+.storyBody p {
+    color: var(--brown);
+    line-height: 1.75;
+    margin-bottom: 1.25rem;
+}
+
+.valuesSection {
+    background-color: var(--offwhite);
+    padding-block: 4.5rem;
+}
+
+.valuesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 2rem;
+}
+
+.valueCard {
+    text-align: center;
+    padding: 1rem;
+}
+
+.valueIcon {
+    width: 3.75rem;
+    height: 3.75rem;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background-color: var(--cream);
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.valueCard h3 {
+    font-size: 1.02rem;
+    color: var(--espresso);
+    margin-bottom: 0.4rem;
+}
+
+.valueCard p {
+    font-size: 0.88rem;
+    color: var(--brown);
+    line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+    .story {
+        grid-template-columns: 1fr;
+    }
+
+}

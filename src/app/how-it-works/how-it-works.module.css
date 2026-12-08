@@ -1,0 +1,47 @@
+.hero {
+    max-width: 34rem;
+    text-align: center;
+    margin-inline: auto;
+    padding-block: 4rem 1rem;
+}
+
+.hero h1 {
+    font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+    color: var(--espresso);
+    margin-top: 0.75rem;
+}
+
+.gridSection {
+    padding-block: 2rem 4rem;
+}
+
+.detailSection {
+    background-color: var(--offwhite);
+    padding-block: 4rem;
+}
+
+.detailGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 2rem;
+}
+
+.detailCard h2 {
+    font-size: 1.05rem;
+    color: var(--espresso);
+    margin-bottom: 0.6rem;
+}
+
+.detailCard p {
+    font-size: 0.9rem;
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+.cta {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-block: 4rem;
+}

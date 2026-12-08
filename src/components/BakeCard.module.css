@@ -1,0 +1,97 @@
+.card {
+    background-color: var(--offwhite);
+    border-radius: 1.25rem;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(47, 38, 34, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.photo {
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--offwhite);
+}
+
+.accent-sage { background-color: var(--sage); }
+.accent-blue { background-color: var(--blue); }
+.accent-rose { background-color: var(--rose); }
+.accent-teal { background-color: var(--teal); }
+
+.body {
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    flex: 1;
+}
+
+.headRow {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.headRow h3 {
+    font-size: 1.05rem;
+    color: var(--espresso);
+}
+
+.price {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--blue);
+    white-space: nowrap;
+}
+
+.description {
+    font-size: 0.88rem;
+    color: var(--brown);
+    line-height: 1.5;
+    flex: 1;
+}
+
+.allergens {
+    font-size: 0.78rem;
+    color: var(--brown);
+    opacity: 0.8;
+}
+
+.shipNote {
+    font-size: 0.78rem;
+    color: var(--rose);
+    font-weight: 500;
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.25rem;
+}
+
+.stepper button {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    border: 1px solid rgba(47, 38, 34, 0.18);
+    background-color: transparent;
+    color: var(--espresso);
+    font-size: 1rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.stepper button:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+}
+
+.stepper span {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--espresso);
+}

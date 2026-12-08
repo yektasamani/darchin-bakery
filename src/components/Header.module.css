@@ -1,0 +1,132 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: rgba(248, 242, 234, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(47, 38, 34, 0.08);
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 1.1rem;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.logoMain {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--espresso);
+}
+
+.logoSub {
+    font-family: var(--font-display);
+    font-size: 0.65rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--brown);
+    margin-top: 0.2rem;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.navLink {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--bark);
+    transition: color 0.15s ease;
+}
+
+.navLink:hover {
+    color: var(--blue);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+}
+
+.iconLink {
+    color: var(--bark);
+    display: inline-flex;
+    transition: color 0.15s ease;
+}
+
+.cartIconWrap {
+    position: relative;
+    display: inline-flex;
+}
+
+.cartBadge {
+    position: absolute;
+    top: -0.5rem;
+    right: -0.6rem;
+    min-width: 1.1rem;
+    height: 1.1rem;
+    padding: 0 0.25rem;
+    border-radius: 999px;
+    background-color: var(--blue);
+    color: var(--offwhite);
+    font-size: 0.65rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.iconLink:hover {
+    color: var(--blue);
+}
+
+.menuToggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--bark);
+    padding: 0.25rem;
+}
+
+@media (max-width: 780px) {
+    .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        background-color: var(--offwhite);
+        border-bottom: 1px solid rgba(47, 38, 34, 0.08);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.25s ease;
+    }
+
+    .navOpen {
+        max-height: 20rem;
+    }
+
+    .navLink {
+        width: 100%;
+        padding: 0.9rem 1.5rem;
+        border-top: 1px solid rgba(47, 38, 34, 0.06);
+    }
+
+    .menuToggle {
+        display: inline-flex;
+    }
+}

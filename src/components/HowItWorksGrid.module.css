@@ -1,0 +1,34 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 2rem;
+}
+
+.step {
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+.icon {
+    width: 4rem;
+    height: 4rem;
+    margin: 0 auto 1.1rem;
+    border-radius: 50%;
+    background-color: var(--cream);
+    color: var(--brown);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step h3 {
+    font-size: 1.05rem;
+    color: var(--espresso);
+    margin-bottom: 0.4rem;
+}
+
+.step p {
+    font-size: 0.88rem;
+    color: var(--brown);
+    line-height: 1.5;
+}
